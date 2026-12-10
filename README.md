@@ -8,7 +8,7 @@ A Conn3x circuit that builds an Active Directory domain from roles. One server m
 
 ```hcl
 module "ad" {
-  source = "github.com/conn3xorg/circuit-active-directory?ref=v0.1.0"
+  source = "github.com/conn3xorg/circuit-active-directory?ref=v0.1.2"
 
   domain_name  = "lab.example.com"
   netbios_name = "LAB"
